@@ -3,7 +3,7 @@
 [中文](./README.overflow.md) | **English** · [Formal List](./README.en.md)
 
 > Star List entries beyond the formal cap of 42, ranked by total GitHub Stars  
-> Source: [wind8ai loop-engineering list](https://github.com/stars/wind8ai/lists/loop-engineering) · Updated: 2026-11-24
+> Source: [wind8ai loop-engineering list](https://github.com/stars/wind8ai/lists/loop-engineering) · Updated: 2026-11-29
 
 ---
 
@@ -13,11 +13,11 @@
 02. [ClaytonFarr/ralph-playbook (1k ⭐)](#2-claytonfarrralph-playbook-1k-)
 03. [snwfdhmp/awesome-ralph (939 ⭐)](#3-snwfdhmpawesome-ralph-939-)
 04. [vercel-labs/ralph-loop-agent (848 ⭐)](#4-vercel-labsralph-loop-agent-848-)
-05. [coleam00/skills (791 ⭐)](#5-coleam00skills-791-)
+05. [coleam00/skills (802 ⭐)](#5-coleam00skills-802-)
 06. [shotgun-sh/shotgun (687 ⭐)](#6-shotgun-shshotgun-687-)
-07. [breezewish/CodexPotter (636 ⭐)](#7-breezewishcodexpotter-636-)
-08. [microsoft/Orchard-Agentic (565 ⭐)](#8-microsoftorchard-agentic-565-)
-09. [ChaoYue0307/awesome-loop-engineering (60 ⭐)](#9-chaoyue0307awesome-loop-engineering-60-)
+07. [breezewish/CodexPotter (635 ⭐)](#7-breezewishcodexpotter-635-)
+08. [microsoft/Orchard-Agentic (564 ⭐)](#8-microsoftorchard-agentic-564-)
+09. [ChaoYue0307/awesome-loop-engineering (61 ⭐)](#9-chaoyue0307awesome-loop-engineering-61-)
 10. [microsoft/Loopsbench (37 ⭐)](#10-microsoftloopsbench-37-)
 11. [wind8ai/llm-dualoop (7 ⭐)](#11-wind8aillm-dualoop-7-)
 
@@ -71,7 +71,7 @@
 
 ---
 
-## 5. coleam00/skills (791 ⭐)
+## 5. coleam00/skills (802 ⭐)
 
 **🔗** https://github.com/coleam00/skills  
 **🍴** Forks 204 | **🔄** Updated 2026-11-21  
@@ -86,7 +86,7 @@
 ## 6. shotgun-sh/shotgun (687 ⭐)
 
 **🔗** https://github.com/shotgun-sh/shotgun  
-**🍴** Forks 37 | **🔄** Updated 2026-06-02  
+**🍴** Forks 38 | **🔄** Updated 2026-06-02  
 **👤** shotgun-sh — Shotgun SDD tooling team
 
 > Spec-driven development — write codebase-aware specs so AI coding agents don't derail.
@@ -95,10 +95,10 @@
 
 ---
 
-## 7. breezewish/CodexPotter (636 ⭐)
+## 7. breezewish/CodexPotter (635 ⭐)
 
 **🔗** https://github.com/breezewish/CodexPotter  
-**🍴** Forks 55 | **🔄** Updated 2026-09-01  
+**🍴** Forks 54 | **🔄** Updated 2026-09-01  
 **👤** breezewish — author of CodexPotter enhanced /goal workflow
 
 > Enhanced Codex `/goal` workflow for spec/goal-driven development and long-horizon alignment.
@@ -107,7 +107,7 @@
 
 ---
 
-## 8. microsoft/Orchard-Agentic (565 ⭐)
+## 8. microsoft/Orchard-Agentic (564 ⭐)
 
 **🔗** https://github.com/microsoft/Orchard-Agentic  
 **🍴** Forks 45 | **🔄** Updated 2026-11-07  
@@ -119,10 +119,10 @@
 
 ---
 
-## 9. ChaoYue0307/awesome-loop-engineering (60 ⭐)
+## 9. ChaoYue0307/awesome-loop-engineering (61 ⭐)
 
 **🔗** https://github.com/ChaoYue0307/awesome-loop-engineering  
-**🍴** Forks 9 | **🔄** Updated 2026-11-17  
+**🍴** Forks 9 | **🔄** Updated 2026-11-26  
 **👤** Chaoyue He — developer at Nanyang Technological University and curator of awesome-loop-engineering
 
 > Audited Loop Engineering resource map with 509 resources, 15 operational patterns, reusable loop contracts, runnable templates, and an interactive Resource Atlas.
@@ -134,7 +134,7 @@
 ## 10. microsoft/Loopsbench (37 ⭐)
 
 **🔗** https://github.com/microsoft/Loopsbench  
-**🍴** Forks 6 | **🔄** Updated 2026-11-06  
+**🍴** Forks 5 | **🔄** Updated 2026-11-06  
 **👤** Microsoft — team behind the LoopsBench long-horizon agent benchmark
 
 > Microsoft's open-source benchmark and execution harness for long-horizon terminal tasks, using module dependencies, unit acceptance criteria, Docker environments, and verifiers to evaluate coding agents across planning, implementation, testing, and recovery.
@@ -160,7 +160,7 @@
 
 - [ralph-playbook](#2-claytonfarrralph-playbook-1k-) — Practical playbook for autonomous AI coding loops using Geof…
 - [shotgun](#6-shotgun-shshotgun-687-) — Spec-driven development — write codebase-aware specs so AI c…
-- [CodexPotter](#7-breezewishcodexpotter-636-) — Enhanced Codex `/goal` workflow for spec/goal-driven develop…
+- [CodexPotter](#7-breezewishcodexpotter-635-) — Enhanced Codex `/goal` workflow for spec/goal-driven develop…
 
 ### 🔁 Agent Iteration Loops
 
@@ -168,20 +168,20 @@
 - [ralph-playbook](#2-claytonfarrralph-playbook-1k-) — Practical playbook for autonomous AI coding loops using Geof…
 - [awesome-ralph](#3-snwfdhmpawesome-ralph-939-) — Curated list of Ralph / Ralph Wiggum AI coding loop tools, t…
 - [ralph-loop-agent](#4-vercel-labsralph-loop-agent-848-) — Ralph loop agent wrapper for the Vercel AI SDK with continuo…
-- [skills](#5-coleam00skills-791-) — Cole Medin's practical software-delivery skills for coding a…
-- [awesome-loop-engineering](#9-chaoyue0307awesome-loop-engineering-60-) — Audited Loop Engineering resource map with 509 resources, 15…
+- [skills](#5-coleam00skills-802-) — Cole Medin's practical software-delivery skills for coding a…
+- [awesome-loop-engineering](#9-chaoyue0307awesome-loop-engineering-61-) — Audited Loop Engineering resource map with 509 resources, 15…
 - [Loopsbench](#10-microsoftloopsbench-37-) — Microsoft's open-source benchmark and execution harness for …
 - [llm-dualoop](#11-wind8aillm-dualoop-7-) — Dual-loop knowledge-work method combining feedback loops wit…
 
 ### 🤖 Skills & Workflows
 
-- [skills](#5-coleam00skills-791-) — Cole Medin's practical software-delivery skills for coding a…
+- [skills](#5-coleam00skills-802-) — Cole Medin's practical software-delivery skills for coding a…
 
 ### ⚡ Optimization & Methodology
 
 - [loop-engineering-orange-book](#1-alchaincyfloop-engineering-orange-book-11k-) — Bilingual field guide to Loop Engineering, covering the prom…
 - [ralph-playbook](#2-claytonfarrralph-playbook-1k-) — Practical playbook for autonomous AI coding loops using Geof…
-- [Orchard-Agentic](#8-microsoftorchard-agentic-565-) — Microsoft's open-source agentic-modeling research framework,…
+- [Orchard-Agentic](#8-microsoftorchard-agentic-564-) — Microsoft's open-source agentic-modeling research framework,…
 - [Loopsbench](#10-microsoftloopsbench-37-) — Microsoft's open-source benchmark and execution harness for …
 
 
@@ -202,4 +202,4 @@ Linked projects remain under their respective upstream licenses.
 
 ---
 
-*Curated by wind8 | 2026-11-24*
+*Curated by wind8 | 2026-11-29*
