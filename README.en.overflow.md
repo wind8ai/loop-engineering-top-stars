@@ -3,7 +3,7 @@
 [中文](./README.overflow.md) | **English** · [Formal List](./README.en.md)
 
 > Star List entries beyond the formal cap of 42, ranked by total GitHub Stars  
-> Source: [wind8ai loop-engineering list](https://github.com/stars/wind8ai/lists/loop-engineering) · Updated: 2026-12-06
+> Source: [wind8ai loop-engineering list](https://github.com/stars/wind8ai/lists/loop-engineering) · Updated: 2026-12-08
 
 ---
 
@@ -11,12 +11,12 @@
 
 01. [alchaincyf/loop-engineering-orange-book (1.1k ⭐)](#1-alchaincyfloop-engineering-orange-book-11k-)
 02. [ClaytonFarr/ralph-playbook (1k ⭐)](#2-claytonfarrralph-playbook-1k-)
-03. [snwfdhmp/awesome-ralph (939 ⭐)](#3-snwfdhmpawesome-ralph-939-)
+03. [snwfdhmp/awesome-ralph (940 ⭐)](#3-snwfdhmpawesome-ralph-940-)
 04. [vercel-labs/ralph-loop-agent (852 ⭐)](#4-vercel-labsralph-loop-agent-852-)
-05. [coleam00/skills (811 ⭐)](#5-coleam00skills-811-)
+05. [coleam00/skills (813 ⭐)](#5-coleam00skills-813-)
 06. [shotgun-sh/shotgun (688 ⭐)](#6-shotgun-shshotgun-688-)
 07. [breezewish/CodexPotter (636 ⭐)](#7-breezewishcodexpotter-636-)
-08. [microsoft/Orchard-Agentic (567 ⭐)](#8-microsoftorchard-agentic-567-)
+08. [microsoft/Orchard-Agentic (568 ⭐)](#8-microsoftorchard-agentic-568-)
 09. [ChaoYue0307/awesome-loop-engineering (63 ⭐)](#9-chaoyue0307awesome-loop-engineering-63-)
 10. [microsoft/Loopsbench (37 ⭐)](#10-microsoftloopsbench-37-)
 11. [wind8ai/llm-dualoop (7 ⭐)](#11-wind8aillm-dualoop-7-)
@@ -47,7 +47,7 @@
 
 ---
 
-## 3. snwfdhmp/awesome-ralph (939 ⭐)
+## 3. snwfdhmp/awesome-ralph (940 ⭐)
 
 **🔗** https://github.com/snwfdhmp/awesome-ralph  
 **🍴** Forks 79 | **🔄** Updated 2026-11-08  
@@ -71,7 +71,7 @@
 
 ---
 
-## 5. coleam00/skills (811 ⭐)
+## 5. coleam00/skills (813 ⭐)
 
 **🔗** https://github.com/coleam00/skills  
 **🍴** Forks 207 | **🔄** Updated 2026-11-21  
@@ -107,7 +107,7 @@
 
 ---
 
-## 8. microsoft/Orchard-Agentic (567 ⭐)
+## 8. microsoft/Orchard-Agentic (568 ⭐)
 
 **🔗** https://github.com/microsoft/Orchard-Agentic  
 **🍴** Forks 48 | **🔄** Updated 2026-11-07  
@@ -166,22 +166,22 @@
 
 - [loop-engineering-orange-book](#1-alchaincyfloop-engineering-orange-book-11k-) — Bilingual field guide to Loop Engineering, covering the prom…
 - [ralph-playbook](#2-claytonfarrralph-playbook-1k-) — Practical playbook for autonomous AI coding loops using Geof…
-- [awesome-ralph](#3-snwfdhmpawesome-ralph-939-) — Curated list of Ralph / Ralph Wiggum AI coding loop tools, t…
+- [awesome-ralph](#3-snwfdhmpawesome-ralph-940-) — Curated list of Ralph / Ralph Wiggum AI coding loop tools, t…
 - [ralph-loop-agent](#4-vercel-labsralph-loop-agent-852-) — Ralph loop agent wrapper for the Vercel AI SDK with continuo…
-- [skills](#5-coleam00skills-811-) — Cole Medin's practical software-delivery skills for coding a…
+- [skills](#5-coleam00skills-813-) — Cole Medin's practical software-delivery skills for coding a…
 - [awesome-loop-engineering](#9-chaoyue0307awesome-loop-engineering-63-) — Audited Loop Engineering resource map with 509 resources, 15…
 - [Loopsbench](#10-microsoftloopsbench-37-) — Microsoft's open-source benchmark and execution harness for …
 - [llm-dualoop](#11-wind8aillm-dualoop-7-) — Dual-loop knowledge-work method combining feedback loops wit…
 
 ### 🤖 Skills & Workflows
 
-- [skills](#5-coleam00skills-811-) — Cole Medin's practical software-delivery skills for coding a…
+- [skills](#5-coleam00skills-813-) — Cole Medin's practical software-delivery skills for coding a…
 
 ### ⚡ Optimization & Methodology
 
 - [loop-engineering-orange-book](#1-alchaincyfloop-engineering-orange-book-11k-) — Bilingual field guide to Loop Engineering, covering the prom…
 - [ralph-playbook](#2-claytonfarrralph-playbook-1k-) — Practical playbook for autonomous AI coding loops using Geof…
-- [Orchard-Agentic](#8-microsoftorchard-agentic-567-) — Microsoft's open-source agentic-modeling research framework,…
+- [Orchard-Agentic](#8-microsoftorchard-agentic-568-) — Microsoft's open-source agentic-modeling research framework,…
 - [Loopsbench](#10-microsoftloopsbench-37-) — Microsoft's open-source benchmark and execution harness for …
 
 
@@ -202,4 +202,4 @@ Linked projects remain under their respective upstream licenses.
 
 ---
 
-*Curated by wind8 | 2026-12-06*
+*Curated by wind8 | 2026-12-08*
