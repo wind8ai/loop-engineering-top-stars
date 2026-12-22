@@ -3,18 +3,18 @@
 **中文** | [English](./README.en.overflow.md) · [正式榜](./README.md)
 
 > Star List 中超出正式榜 42 个上限的条目，按 GitHub Star 总数降序  
-> 来源：[wind8ai 的 loop-engineering 列表](https://github.com/stars/wind8ai/lists/loop-engineering) · 更新：2026-12-20
+> 来源：[wind8ai 的 loop-engineering 列表](https://github.com/stars/wind8ai/lists/loop-engineering) · 更新：2026-12-22
 
 ---
 
 ## 目录
 
-01. [alchaincyf/loop-engineering-orange-book (1.1k ⭐)](#1-alchaincyfloop-engineering-orange-book-11k-)
+01. [alchaincyf/loop-engineering-orange-book (1.2k ⭐)](#1-alchaincyfloop-engineering-orange-book-12k-)
 02. [ClaytonFarr/ralph-playbook (1k ⭐)](#2-claytonfarrralph-playbook-1k-)
 03. [snwfdhmp/awesome-ralph (941 ⭐)](#3-snwfdhmpawesome-ralph-941-)
 04. [vercel-labs/ralph-loop-agent (854 ⭐)](#4-vercel-labsralph-loop-agent-854-)
-05. [coleam00/skills (831 ⭐)](#5-coleam00skills-831-)
-06. [shotgun-sh/shotgun (689 ⭐)](#6-shotgun-shshotgun-689-)
+05. [coleam00/skills (835 ⭐)](#5-coleam00skills-835-)
+06. [shotgun-sh/shotgun (688 ⭐)](#6-shotgun-shshotgun-688-)
 07. [breezewish/CodexPotter (636 ⭐)](#7-breezewishcodexpotter-636-)
 08. [microsoft/Orchard-Agentic (569 ⭐)](#8-microsoftorchard-agentic-569-)
 09. [ChaoYue0307/awesome-loop-engineering (64 ⭐)](#9-chaoyue0307awesome-loop-engineering-64-)
@@ -23,10 +23,10 @@
 
 ---
 
-## 1. alchaincyf/loop-engineering-orange-book (1.1k ⭐)
+## 1. alchaincyf/loop-engineering-orange-book (1.2k ⭐)
 
 **🔗** https://github.com/alchaincyf/loop-engineering-orange-book  
-**🍴** Fork 110 | **🔄** Updated 2026-12-08  
+**🍴** Fork 111 | **🔄** Updated 2026-12-08  
 **👤** 花叔（alchaincyf）— AI Native Coder，Loop Engineering 橙皮书作者
 
 > 中英双语 Loop Engineering 通俗指南，解释 prompt、context、harness 与外层 loop 的关系，以及循环设计、验证、成本和落地方法。
@@ -38,7 +38,7 @@
 ## 2. ClaytonFarr/ralph-playbook (1k ⭐)
 
 **🔗** https://github.com/ClaytonFarr/ralph-playbook  
-**🍴** Fork 262 | **🔄** Updated 2026-03-06  
+**🍴** Fork 261 | **🔄** Updated 2026-03-06  
 **👤** Clayton Farr — Ralph playbook 作者
 
 > 基于 Geoff Huntley Ralph 方法论的自主 AI coding 循环实操 playbook，覆盖 spec、plan 与 loop 运行要点。
@@ -50,7 +50,7 @@
 ## 3. snwfdhmp/awesome-ralph (941 ⭐)
 
 **🔗** https://github.com/snwfdhmp/awesome-ralph  
-**🍴** Fork 80 | **🔄** Updated 2026-11-08  
+**🍴** Fork 81 | **🔄** Updated 2026-11-08  
 **👤** snwfdhmp — awesome-ralph 策展维护者
 
 > Ralph / Ralph Wiggum AI coding 循环生态 curated list，收录工具、教程与实现参考。
@@ -71,10 +71,10 @@
 
 ---
 
-## 5. coleam00/skills (831 ⭐)
+## 5. coleam00/skills (835 ⭐)
 
 **🔗** https://github.com/coleam00/skills  
-**🍴** Fork 212 | **🔄** Updated 2026-12-16  
+**🍴** Fork 211 | **🔄** Updated 2026-12-16  
 **👤** Cole Medin — Dynamous 生成式 AI 专家与 Agentic Coding 课程作者
 
 > Cole Medin 日常用于 coding agent 软件交付的 Skills 集合，以 prime → plan → implement → validate → review → commit → PR 的 PIV 循环为核心，并提供 worktree 并行、代码评审和构建 AI Layer 的元 Skills。
@@ -83,7 +83,7 @@
 
 ---
 
-## 6. shotgun-sh/shotgun (689 ⭐)
+## 6. shotgun-sh/shotgun (688 ⭐)
 
 **🔗** https://github.com/shotgun-sh/shotgun  
 **🍴** Fork 38 | **🔄** Updated 2026-06-02  
@@ -110,7 +110,7 @@
 ## 8. microsoft/Orchard-Agentic (569 ⭐)
 
 **🔗** https://github.com/microsoft/Orchard-Agentic  
-**🍴** Fork 48 | **🔄** Updated 2026-11-07  
+**🍴** Fork 47 | **🔄** Updated 2026-11-07  
 **👤** Microsoft — Orchard Agentic Modeling 与环境基础设施团队
 
 > Microsoft 开源的 Agentic Modeling 研究框架，以 Kubernetes 原生 Orchard Env 作为跨 Harness、训练器与任务领域的共享沙箱底座，承载 SWE、GUI 与个人助理场景的轨迹蒸馏、RL rollout 和评测流程。
@@ -158,7 +158,7 @@
 
 ### 🔁 Agent 迭代循环
 
-- [loop-engineering-orange-book](#1-alchaincyfloop-engineering-orange-book-11k-) — 中英双语 Loop Engineering 通俗指南，解释 prompt、context、harness 与外层 loo…
+- [loop-engineering-orange-book](#1-alchaincyfloop-engineering-orange-book-12k-) — 中英双语 Loop Engineering 通俗指南，解释 prompt、context、harness 与外层 loo…
 - [ralph-playbook](#2-claytonfarrralph-playbook-1k-) — 基于 Geoff Huntley Ralph 方法论的自主 AI coding 循环实操 playbook，覆盖 spe…
 - [awesome-ralph](#3-snwfdhmpawesome-ralph-941-) — Ralph / Ralph Wiggum AI coding 循环生态 curated list，收录工具、教程与实现参…
 - [ralph-loop-agent](#4-vercel-labsralph-loop-agent-854-) — Vercel AI SDK 上的 Ralph loop agent 封装，提供持续自主运行与验证回调
@@ -168,12 +168,12 @@
 
 ### 🤖 Skills 与工作流
 
-- [skills](#5-coleam00skills-831-) — Cole Medin 日常用于 coding agent 软件交付的 Skills 集合，以 prime → plan …
+- [skills](#5-coleam00skills-835-) — Cole Medin 日常用于 coding agent 软件交付的 Skills 集合，以 prime → plan …
 
 ### ⚡ 优化与方法论
 
-- [loop-engineering-orange-book](#1-alchaincyfloop-engineering-orange-book-11k-) — 中英双语 Loop Engineering 通俗指南，解释 prompt、context、harness 与外层 loo…
-- [shotgun](#6-shotgun-shshotgun-689-) — Spec 驱动开发工具：生成 codebase-aware spec，防止 AI coding agent 偏离轨道
+- [loop-engineering-orange-book](#1-alchaincyfloop-engineering-orange-book-12k-) — 中英双语 Loop Engineering 通俗指南，解释 prompt、context、harness 与外层 loo…
+- [shotgun](#6-shotgun-shshotgun-688-) — Spec 驱动开发工具：生成 codebase-aware spec，防止 AI coding agent 偏离轨道
 - [CodexPotter](#7-breezewishcodexpotter-636-) — 增强 Codex `/goal` 的 spec/goal 驱动工作流，帮助 agent 在长任务中保持目标对齐
 - [Orchard-Agentic](#8-microsoftorchard-agentic-569-) — Microsoft 开源的 Agentic Modeling 研究框架，以 Kubernetes 原生 Orchard …
 - [Loopsbench](#10-microsoftloopsbench-37-) — Microsoft 开源的长周期终端任务 Agent benchmark 与执行 Harness，用模块依赖、单元验收、…
@@ -196,4 +196,4 @@
 
 ---
 
-*由 wind8 整理 | 2026-12-20*
+*由 wind8 整理 | 2026-12-22*
