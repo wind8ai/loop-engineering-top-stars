@@ -3,7 +3,7 @@
 [中文](./README.overflow.md) | **English** · [Formal List](./README.en.md)
 
 > Star List entries beyond the formal cap of 42, ranked by total GitHub Stars  
-> Source: [wind8ai loop-engineering list](https://github.com/stars/wind8ai/lists/loop-engineering) · Updated: 2026-12-22
+> Source: [wind8ai loop-engineering list](https://github.com/stars/wind8ai/lists/loop-engineering) · Updated: 2026-12-27
 
 ---
 
@@ -11,14 +11,14 @@
 
 01. [alchaincyf/loop-engineering-orange-book (1.2k ⭐)](#1-alchaincyfloop-engineering-orange-book-12k-)
 02. [ClaytonFarr/ralph-playbook (1k ⭐)](#2-claytonfarrralph-playbook-1k-)
-03. [snwfdhmp/awesome-ralph (941 ⭐)](#3-snwfdhmpawesome-ralph-941-)
+03. [snwfdhmp/awesome-ralph (939 ⭐)](#3-snwfdhmpawesome-ralph-939-)
 04. [vercel-labs/ralph-loop-agent (854 ⭐)](#4-vercel-labsralph-loop-agent-854-)
-05. [coleam00/skills (835 ⭐)](#5-coleam00skills-835-)
-06. [shotgun-sh/shotgun (688 ⭐)](#6-shotgun-shshotgun-688-)
+05. [coleam00/skills (839 ⭐)](#5-coleam00skills-839-)
+06. [shotgun-sh/shotgun (687 ⭐)](#6-shotgun-shshotgun-687-)
 07. [breezewish/CodexPotter (636 ⭐)](#7-breezewishcodexpotter-636-)
 08. [microsoft/Orchard-Agentic (569 ⭐)](#8-microsoftorchard-agentic-569-)
-09. [ChaoYue0307/awesome-loop-engineering (64 ⭐)](#9-chaoyue0307awesome-loop-engineering-64-)
-10. [microsoft/Loopsbench (37 ⭐)](#10-microsoftloopsbench-37-)
+09. [ChaoYue0307/awesome-loop-engineering (65 ⭐)](#9-chaoyue0307awesome-loop-engineering-65-)
+10. [microsoft/Loopsbench (38 ⭐)](#10-microsoftloopsbench-38-)
 11. [wind8ai/llm-dualoop (6 ⭐)](#11-wind8aillm-dualoop-6-)
 
 ---
@@ -38,7 +38,7 @@
 ## 2. ClaytonFarr/ralph-playbook (1k ⭐)
 
 **🔗** https://github.com/ClaytonFarr/ralph-playbook  
-**🍴** Forks 261 | **🔄** Updated 2026-03-06  
+**🍴** Forks 262 | **🔄** Updated 2026-03-06  
 **👤** Clayton Farr — author of the Ralph playbook
 
 > Practical playbook for autonomous AI coding loops using Geoff Huntley's Ralph methodology.
@@ -47,7 +47,7 @@
 
 ---
 
-## 3. snwfdhmp/awesome-ralph (941 ⭐)
+## 3. snwfdhmp/awesome-ralph (939 ⭐)
 
 **🔗** https://github.com/snwfdhmp/awesome-ralph  
 **🍴** Forks 81 | **🔄** Updated 2026-11-08  
@@ -71,10 +71,10 @@
 
 ---
 
-## 5. coleam00/skills (835 ⭐)
+## 5. coleam00/skills (839 ⭐)
 
 **🔗** https://github.com/coleam00/skills  
-**🍴** Forks 211 | **🔄** Updated 2026-12-16  
+**🍴** Forks 210 | **🔄** Updated 2026-12-16  
 **👤** Cole Medin — generative AI specialist at Dynamous and creator of the Agentic Coding course
 
 > Cole Medin's practical software-delivery skills for coding agents, centered on the prime-plan-implement-validate-review-commit-PR PIV loop with worktree parallelism, review workflows, and meta-skills for building an AI layer.
@@ -83,7 +83,7 @@
 
 ---
 
-## 6. shotgun-sh/shotgun (688 ⭐)
+## 6. shotgun-sh/shotgun (687 ⭐)
 
 **🔗** https://github.com/shotgun-sh/shotgun  
 **🍴** Forks 38 | **🔄** Updated 2026-06-02  
@@ -119,10 +119,10 @@
 
 ---
 
-## 9. ChaoYue0307/awesome-loop-engineering (64 ⭐)
+## 9. ChaoYue0307/awesome-loop-engineering (65 ⭐)
 
 **🔗** https://github.com/ChaoYue0307/awesome-loop-engineering  
-**🍴** Forks 9 | **🔄** Updated 2026-12-16  
+**🍴** Forks 9 | **🔄** Updated 2026-12-23  
 **👤** Chaoyue He — developer at Nanyang Technological University and curator of awesome-loop-engineering
 
 > Audited Loop Engineering resource map with 509 resources, 15 operational patterns, reusable loop contracts, runnable templates, and an interactive Resource Atlas.
@@ -131,10 +131,10 @@
 
 ---
 
-## 10. microsoft/Loopsbench (37 ⭐)
+## 10. microsoft/Loopsbench (38 ⭐)
 
 **🔗** https://github.com/microsoft/Loopsbench  
-**🍴** Forks 7 | **🔄** Updated 2026-11-06  
+**🍴** Forks 8 | **🔄** Updated 2026-11-06  
 **👤** Microsoft — team behind the LoopsBench long-horizon agent benchmark
 
 > Microsoft's open-source benchmark and execution harness for long-horizon terminal tasks, using module dependencies, unit acceptance criteria, Docker environments, and verifiers to evaluate coding agents across planning, implementation, testing, and recovery.
@@ -159,30 +159,30 @@
 ### 📋 Spec-Driven Development
 
 - [ralph-playbook](#2-claytonfarrralph-playbook-1k-) — Practical playbook for autonomous AI coding loops using Geof…
-- [shotgun](#6-shotgun-shshotgun-688-) — Spec-driven development — write codebase-aware specs so AI c…
+- [shotgun](#6-shotgun-shshotgun-687-) — Spec-driven development — write codebase-aware specs so AI c…
 - [CodexPotter](#7-breezewishcodexpotter-636-) — Enhanced Codex `/goal` workflow for spec/goal-driven develop…
 
 ### 🔁 Agent Iteration Loops
 
 - [loop-engineering-orange-book](#1-alchaincyfloop-engineering-orange-book-12k-) — Bilingual field guide to Loop Engineering, covering the prom…
 - [ralph-playbook](#2-claytonfarrralph-playbook-1k-) — Practical playbook for autonomous AI coding loops using Geof…
-- [awesome-ralph](#3-snwfdhmpawesome-ralph-941-) — Curated list of Ralph / Ralph Wiggum AI coding loop tools, t…
+- [awesome-ralph](#3-snwfdhmpawesome-ralph-939-) — Curated list of Ralph / Ralph Wiggum AI coding loop tools, t…
 - [ralph-loop-agent](#4-vercel-labsralph-loop-agent-854-) — Ralph loop agent wrapper for the Vercel AI SDK with continuo…
-- [skills](#5-coleam00skills-835-) — Cole Medin's practical software-delivery skills for coding a…
-- [awesome-loop-engineering](#9-chaoyue0307awesome-loop-engineering-64-) — Audited Loop Engineering resource map with 509 resources, 15…
-- [Loopsbench](#10-microsoftloopsbench-37-) — Microsoft's open-source benchmark and execution harness for …
+- [skills](#5-coleam00skills-839-) — Cole Medin's practical software-delivery skills for coding a…
+- [awesome-loop-engineering](#9-chaoyue0307awesome-loop-engineering-65-) — Audited Loop Engineering resource map with 509 resources, 15…
+- [Loopsbench](#10-microsoftloopsbench-38-) — Microsoft's open-source benchmark and execution harness for …
 - [llm-dualoop](#11-wind8aillm-dualoop-6-) — Dual-loop knowledge-work method combining feedback loops wit…
 
 ### 🤖 Skills & Workflows
 
-- [skills](#5-coleam00skills-835-) — Cole Medin's practical software-delivery skills for coding a…
+- [skills](#5-coleam00skills-839-) — Cole Medin's practical software-delivery skills for coding a…
 
 ### ⚡ Optimization & Methodology
 
 - [loop-engineering-orange-book](#1-alchaincyfloop-engineering-orange-book-12k-) — Bilingual field guide to Loop Engineering, covering the prom…
 - [ralph-playbook](#2-claytonfarrralph-playbook-1k-) — Practical playbook for autonomous AI coding loops using Geof…
 - [Orchard-Agentic](#8-microsoftorchard-agentic-569-) — Microsoft's open-source agentic-modeling research framework,…
-- [Loopsbench](#10-microsoftloopsbench-37-) — Microsoft's open-source benchmark and execution harness for …
+- [Loopsbench](#10-microsoftloopsbench-38-) — Microsoft's open-source benchmark and execution harness for …
 
 
 ---
@@ -202,4 +202,4 @@ Linked projects remain under their respective upstream licenses.
 
 ---
 
-*Curated by wind8 | 2026-12-22*
+*Curated by wind8 | 2026-12-27*
