@@ -3,18 +3,18 @@
 [中文](./README.md) | **English** · [Overflow](./README.en.overflow.md)
 
 > Curated Loop Engineering Projects — Spec-Driven Loops, Agent Iteration & SDD Workflows  
-> Source: [wind8ai loop-engineering list](https://github.com/stars/wind8ai/lists/loop-engineering) · Updated: 2026-12-27
+> Source: [wind8ai loop-engineering list](https://github.com/stars/wind8ai/lists/loop-engineering) · Updated: 2026-12-29
 
 ---
 
 ## Contents
 
-01. [mattpocock/skills (358k ⭐)](#1-mattpocockskills-358k-)
-02. [obra/superpowers (344k ⭐)](#2-obrasuperpowers-344k-)
-03. [affaan-m/ECC (330k ⭐)](#3-affaan-mecc-330k-)
-04. [multica-ai/andrej-karpathy-skills (243k ⭐)](#4-multica-aiandrej-karpathy-skills-243k-)
+01. [mattpocock/skills (360k ⭐)](#1-mattpocockskills-360k-)
+02. [obra/superpowers (345k ⭐)](#2-obrasuperpowers-345k-)
+03. [affaan-m/ECC (331k ⭐)](#3-affaan-mecc-331k-)
+04. [multica-ai/andrej-karpathy-skills (244k ⭐)](#4-multica-aiandrej-karpathy-skills-244k-)
 05. [github/spec-kit (157k ⭐)](#5-githubspec-kit-157k-)
-06. [Leonxlnx/taste-skill (134k ⭐)](#6-leonxlnxtaste-skill-134k-)
+06. [Leonxlnx/taste-skill (135k ⭐)](#6-leonxlnxtaste-skill-135k-)
 07. [addyosmani/agent-skills (127k ⭐)](#7-addyosmaniagent-skills-127k-)
 08. [karpathy/autoresearch (103k ⭐)](#8-karpathyautoresearch-103k-)
 09. [Fission-AI/OpenSpec (78k ⭐)](#9-fission-aiopenspec-78k-)
@@ -34,14 +34,14 @@
 23. [loopx-project/loopx (6.9k ⭐)](#23-loopx-projectloopx-69k-)
 24. [anthropics/claude-plugins-community (5k ⭐)](#24-anthropicsclaude-plugins-community-5k-)
 25. [gotalab/cc-sdd (3.8k ⭐)](#25-gotalabcc-sdd-38k-)
-26. [rpamis/comet (3.3k ⭐)](#26-rpamiscomet-33k-)
+26. [rpamis/comet (3.4k ⭐)](#26-rpamiscomet-34k-)
 27. [Forward-Future/loopy (3.3k ⭐)](#27-forward-futureloopy-33k-)
 28. [mikeyobrien/ralph-orchestrator (3.2k ⭐)](#28-mikeyobrienralph-orchestrator-32k-)
 29. [michaelshimeles/ralphy (3k ⭐)](#29-michaelshimelesralphy-3k-)
 30. [humanlayer/advanced-context-engineering-for-coding-agents (2.9k ⭐)](#30-humanlayeradvanced-context-engineering-for-coding-agents-29k-)
-31. [777genius/agent-teams-ai (2.7k ⭐)](#31-777geniusagent-teams-ai-27k-)
-32. [subsy/ralph-tui (2.5k ⭐)](#32-subsyralph-tui-25k-)
-33. [the-open-engine/zeroshot (2.5k ⭐)](#33-the-open-enginezeroshot-25k-)
+31. [777genius/agent-teams-ai (2.8k ⭐)](#31-777geniusagent-teams-ai-28k-)
+32. [the-open-engine/zeroshot (2.5k ⭐)](#32-the-open-enginezeroshot-25k-)
+33. [subsy/ralph-tui (2.5k ⭐)](#33-subsyralph-tui-25k-)
 34. [uber/ADR (2.2k ⭐)](#34-uberadr-22k-)
 35. [maxritter/pilot-shell (2.2k ⭐)](#35-maxritterpilot-shell-22k-)
 36. [Th0rgal/open-ralph-wiggum (1.9k ⭐)](#36-th0rgalopen-ralph-wiggum-19k-)
@@ -56,10 +56,10 @@
 
 ---
 
-## 1. mattpocock/skills (358k ⭐)
+## 1. mattpocock/skills (360k ⭐)
 
 **🔗** https://github.com/mattpocock/skills  
-**🍴** Forks 30k | **🔄** Updated 2026-12-23  
+**🍴** Forks 30k | **🔄** Updated 2026-12-28  
 **👤** Matt Pocock — TypeScript educator and Total TypeScript founder
 
 > Matt Pocock's personal skills collection, straight from his .claude directory for real engineers.
@@ -68,10 +68,10 @@
 
 ---
 
-## 2. obra/superpowers (344k ⭐)
+## 2. obra/superpowers (345k ⭐)
 
 **🔗** https://github.com/obra/superpowers  
-**🍴** Forks 30k | **🔄** Updated 2026-12-25  
+**🍴** Forks 31k | **🔄** Updated 2026-12-25  
 **👤** Jesse Vincent — Keyboardio founder and long-time open-source contributor
 
 > Agentic skills framework and software development methodology — spec-first planning, TDD, and subagent-driven dev loops.
@@ -80,10 +80,10 @@
 
 ---
 
-## 3. affaan-m/ECC (330k ⭐)
+## 3. affaan-m/ECC (331k ⭐)
 
 **🔗** https://github.com/affaan-m/ECC  
-**🍴** Forks 48k | **🔄** Updated 2026-12-23  
+**🍴** Forks 48k | **🔄** Updated 2026-12-29  
 **👤** Affaan Mustafa — Anthropic hackathon winner and PMX founding engineer
 
 > Agent harness performance optimization system — skills, instincts, memory, security, and research-first development.
@@ -92,7 +92,7 @@
 
 ---
 
-## 4. multica-ai/andrej-karpathy-skills (243k ⭐)
+## 4. multica-ai/andrej-karpathy-skills (244k ⭐)
 
 **🔗** https://github.com/multica-ai/andrej-karpathy-skills  
 **🍴** Forks 24k | **🔄** Updated 2026-04-20  
@@ -116,10 +116,10 @@
 
 ---
 
-## 6. Leonxlnx/taste-skill (134k ⭐)
+## 6. Leonxlnx/taste-skill (135k ⭐)
 
 **🔗** https://github.com/Leonxlnx/taste-skill  
-**🍴** Forks 9.1k | **🔄** Updated 2026-12-27  
+**🍴** Forks 9.2k | **🔄** Updated 2026-12-28  
 **👤** Leon Lin — founder of Taste Skill
 
 > Design taste skill that stops AI from generating boring, generic UI slop.
@@ -155,7 +155,7 @@
 ## 9. Fission-AI/OpenSpec (78k ⭐)
 
 **🔗** https://github.com/Fission-AI/OpenSpec  
-**🍴** Forks 5.3k | **🔄** Updated 2026-12-26  
+**🍴** Forks 5.3k | **🔄** Updated 2026-12-29  
 **👤** Fission-AI — open-source SDD framework team
 
 > Spec-driven development (SDD) for AI coding assistants.
@@ -167,7 +167,7 @@
 ## 10. bmad-code-org/BMAD-METHOD (57k ⭐)
 
 **🔗** https://github.com/bmad-code-org/BMAD-METHOD  
-**🍴** Forks 6.3k | **🔄** Updated 2026-12-27  
+**🍴** Forks 6.3k | **🔄** Updated 2026-12-28  
 **👤** BMAD team — open-source org for AI-driven agile development
 
 > Breakthrough Method for Agile AI Driven Development.
@@ -179,7 +179,7 @@
 ## 11. OthmanAdi/planning-with-files (29k ⭐)
 
 **🔗** https://github.com/OthmanAdi/planning-with-files  
-**🍴** Forks 2.4k | **🔄** Updated 2026-12-26  
+**🍴** Forks 2.4k | **🔄** Updated 2026-12-28  
 **👤** Ahmad Othman Adi (OthmanAdi) — educator at migRaven and author of planning-with-files
 
 > Persistent file-based planning for AI coding agents — crash-proof markdown plans that survive context loss, with completion gates and multi-agent shared state.
@@ -191,7 +191,7 @@
 ## 12. cursor/plugins (28k ⭐)
 
 **🔗** https://github.com/cursor/plugins  
-**🍴** Forks 3.1k | **🔄** Updated 2026-12-26  
+**🍴** Forks 3.1k | **🔄** Updated 2026-12-29  
 **👤** Cursor — team behind the Cursor plugin specification and official marketplace
 
 > Cursor's official plugin specification and marketplace, packaging skills, rules, agents, and MCP configuration for engineering loops such as spec-driven development, continual learning, code review, browser verification, and multi-agent orchestration.
@@ -203,7 +203,7 @@
 ## 13. EveryInc/compound-engineering-plugin (27k ⭐)
 
 **🔗** https://github.com/EveryInc/compound-engineering-plugin  
-**🍴** Forks 2k | **🔄** Updated 2026-12-27  
+**🍴** Forks 2k | **🔄** Updated 2026-12-29  
 **👤** Every — team behind the Compound Engineering methodology and plugin
 
 > Every's official Compound Engineering plugin, packaging research, planning, implementation, review, and learning into reusable skills for Claude Code, Codex, Cursor, and other agents.
@@ -215,7 +215,7 @@
 ## 14. PrimeIntellect-ai/prime-agent (23k ⭐)
 
 **🔗** https://github.com/PrimeIntellect-ai/prime-agent  
-**🍴** Forks 2.6k | **🔄** Updated 2026-12-26  
+**🍴** Forks 2.6k | **🔄** Updated 2026-12-29  
 **👤** Prime Intellect — team behind Prime Agent and open agent-research infrastructure
 
 > Prime Intellect's open-source self-improving coding and research agent, combining a Recursive Language Model with a Continual Harness for persistent REPL state, subagents, memory, skills, and reviewable refinement across long-running tasks.
@@ -239,7 +239,7 @@
 ## 16. pydantic/pydantic-ai (22k ⭐)
 
 **🔗** https://github.com/pydantic/pydantic-ai  
-**🍴** Forks 3.6k | **🔄** Updated 2026-12-27  
+**🍴** Forks 3.6k | **🔄** Updated 2026-12-29  
 **👤** Pydantic — team behind Pydantic AI and Pydantic AI Harness
 
 > Pydantic's typed Python AI SDK and agent harness for multi-model agents, realtime voice, images, embeddings, and structured output, with composable memory, subagents, context management, and long-running coding workflows.
@@ -263,7 +263,7 @@
 ## 18. mindfold-ai/Trellis (15k ⭐)
 
 **🔗** https://github.com/mindfold-ai/Trellis  
-**🍴** Forks 929 | **🔄** Updated 2026-09-29  
+**🍴** Forks 930 | **🔄** Updated 2026-09-29  
 **👤** mindfold-ai — Trellis agent harness team
 
 > High-performance agent harness runtime for complete agentic workflows and multi-tool integration.
@@ -275,7 +275,7 @@
 ## 19. open-gsd/gsd-core (13k ⭐)
 
 **🔗** https://github.com/open-gsd/gsd-core  
-**🍴** Forks 937 | **🔄** Updated 2026-12-27  
+**🍴** Forks 949 | **🔄** Updated 2026-12-28  
 **👤** open-gsd — maintainers of the GSD workflow harness
 
 > Git. Ship. Done — core spec-driven agentic delivery harness.
@@ -287,7 +287,7 @@
 ## 20. cobusgreyling/loop-engineering (12k ⭐)
 
 **🔗** https://github.com/cobusgreyling/loop-engineering  
-**🍴** Forks 1.6k | **🔄** Updated 2026-12-26  
+**🍴** Forks 1.6k | **🔄** Updated 2026-12-29  
 **👤** Cobus Greyling — AI and language technology writer; creator of Loop Engineering
 
 > Practical patterns, starters and CLI tools for loop engineering with AI coding agents — design systems that prompt and orchestrate agents, with loop-init, loop-audit, loop-cost and Loop Ready scoring.
@@ -299,7 +299,7 @@
 ## 21. kunchenguid/firstmate (9.8k ⭐)
 
 **🔗** https://github.com/kunchenguid/firstmate  
-**🍴** Forks 2.9k | **🔄** Updated 2026-12-17  
+**🍴** Forks 2.9k | **🔄** Updated 2026-12-28  
 **👤** Kun Cheng (kunchenguid) — creator of firstmate and former engineer at Meta, Microsoft, and Atlassian
 
 > A portable agent distribution for coordinating parallel coding-agent crews, with instructions, skills, tools, and state conventions. A primary agent assigns isolated-worktree tasks, supervises execution, and delivers pull requests or investigation reports using persistent state and visible session backends.
@@ -311,7 +311,7 @@
 ## 22. frankbria/ralph-claude-code (9.8k ⭐)
 
 **🔗** https://github.com/frankbria/ralph-claude-code  
-**🍴** Forks 723 | **🔄** Updated 2026-12-19  
+**🍴** Forks 723 | **🔄** Updated 2026-12-27  
 **👤** Frank Bria — author of the ralph-claude-code autonomous dev loop
 
 > Autonomous AI development loop for Claude Code with intelligent exit detection.
@@ -323,7 +323,7 @@
 ## 23. loopx-project/loopx (6.9k ⭐)
 
 **🔗** https://github.com/loopx-project/loopx  
-**🍴** Forks 658 | **🔄** Updated 2026-12-27  
+**🍴** Forks 660 | **🔄** Updated 2026-12-29  
 **👤** Huang Ruiteng (huangruiteng) — ByteDance AML engineer and creator of loopx
 
 > Lightweight state kernel for long-running AI agent teams, with durable goals, quota-aware auto-wake, executable todos, evidence logs, and verifiable handoffs across Codex, Claude Code, and other loops.
@@ -335,7 +335,7 @@
 ## 24. anthropics/claude-plugins-community (5k ⭐)
 
 **🔗** https://github.com/anthropics/claude-plugins-community  
-**🍴** Forks 382 | **🔄** Updated 2026-12-16  
+**🍴** Forks 383 | **🔄** Updated 2026-12-16  
 **👤** Anthropic — maintainers of the Claude community plugin directory
 
 > Read-only mirror of the community plugin marketplace for Claude Cowork and Claude Code, continuously syncing reviewed skills and workflow plugins as a community extension point for reusable agent loops.
@@ -347,7 +347,7 @@
 ## 25. gotalab/cc-sdd (3.8k ⭐)
 
 **🔗** https://github.com/gotalab/cc-sdd  
-**🍴** Forks 286 | **🔄** Updated 2026-10-22  
+**🍴** Forks 287 | **🔄** Updated 2026-10-22  
 **👤** gotalab — cc-sdd spec-driven development harness team
 
 > Minimal SDD harness that turns approved specs into long-running autonomous implementation across major coding agents.
@@ -356,10 +356,10 @@
 
 ---
 
-## 26. rpamis/comet (3.3k ⭐)
+## 26. rpamis/comet (3.4k ⭐)
 
 **🔗** https://github.com/rpamis/comet  
-**🍴** Forks 325 | **🔄** Updated 2026-12-25  
+**🍴** Forks 325 | **🔄** Updated 2026-12-28  
 **👤** rpamis — maintainers of the Comet long-running agent workflow platform
 
 > Resumable long-running coding workflow and skill platform connecting OpenSpec, Superpowers, execution, verification, evaluation, and release through state machines and phase guards.
@@ -416,10 +416,10 @@
 
 ---
 
-## 31. 777genius/agent-teams-ai (2.7k ⭐)
+## 31. 777genius/agent-teams-ai (2.8k ⭐)
 
 **🔗** https://github.com/777genius/agent-teams-ai  
-**🍴** Forks 425 | **🔄** Updated 2026-12-26  
+**🍴** Forks 430 | **🔄** Updated 2026-12-29  
 **👤** Ilya (777genius) — creator of Agent Teams AI and multi-agent collaboration tooling
 
 > Desktop app for autonomous multi-agent teams with task boards, inter-agent messaging, and peer review across Codex, Claude Code, OpenCode, Cursor, and other providers.
@@ -428,27 +428,27 @@
 
 ---
 
-## 32. subsy/ralph-tui (2.5k ⭐)
-
-**🔗** https://github.com/subsy/ralph-tui  
-**🍴** Forks 237 | **🔄** Updated 2026-12-25  
-**👤** subsy — author of Ralph TUI agent loop orchestrator
-
-> Terminal UI orchestrator connecting coding agents to task lists for autonomous one-by-one loop execution.
-
-**Matched Capabilities**: 🤖 Agent Integration · 🔀 Multi-Agent Orchestration
-
----
-
-## 33. the-open-engine/zeroshot (2.5k ⭐)
+## 32. the-open-engine/zeroshot (2.5k ⭐)
 
 **🔗** https://github.com/the-open-engine/zeroshot  
-**🍴** Forks 233 | **🔄** Updated 2026-12-25  
+**🍴** Forks 234 | **🔄** Updated 2026-12-29  
 **👤** The Open Engine Company — team behind Zeroshot autonomous engineering orchestration
 
 > Multi-agent orchestration CLI for autonomous software engineering, separating executors from independent verifiers and iterating on reproducible failures with a persistent run ledger.
 
 **Matched Capabilities**: 🤖 Agent Integration
+
+---
+
+## 33. subsy/ralph-tui (2.5k ⭐)
+
+**🔗** https://github.com/subsy/ralph-tui  
+**🍴** Forks 237 | **🔄** Updated 2026-12-27  
+**👤** subsy — author of Ralph TUI agent loop orchestrator
+
+> Terminal UI orchestrator connecting coding agents to task lists for autonomous one-by-one loop execution.
+
+**Matched Capabilities**: 🤖 Agent Integration · 🔀 Multi-Agent Orchestration
 
 ---
 
@@ -467,7 +467,7 @@
 ## 35. maxritter/pilot-shell (2.2k ⭐)
 
 **🔗** https://github.com/maxritter/pilot-shell  
-**🍴** Forks 181 | **🔄** Updated 2026-12-27  
+**🍴** Forks 180 | **🔄** Updated 2026-12-28  
 **👤** Max Ritter — author of pilot-shell production agent workflows
 
 > Spec-driven planning, enforced TDD, persistent memory, and quality gates for production-ready Claude Code and Codex agents.
@@ -491,7 +491,7 @@
 ## 37. spec-kitty/spec-kitty (1.8k ⭐)
 
 **🔗** https://github.com/spec-kitty/spec-kitty  
-**🍴** Forks 214 | **🔄** Updated 2026-12-26  
+**🍴** Forks 214 | **🔄** Updated 2026-12-29  
 **👤** Spec Kitty — maintainers of the spec-kitty spec-driven development toolkit
 
 > Spec-driven development toolkit for Claude, Cursor, Gemini, and Codex, with an integrated Kanban dashboard, Git worktrees, and automated merge workflows.
@@ -503,7 +503,7 @@
 ## 38. ghuntley/how-to-ralph-wiggum (1.8k ⭐)
 
 **🔗** https://github.com/ghuntley/how-to-ralph-wiggum  
-**🍴** Forks 147 | **🔄** Updated 2026-01-11  
+**🍴** Forks 146 | **🔄** Updated 2026-01-11  
 **👤** Geoffrey Huntley — creator of the Ralph Wiggum methodology
 
 > Canonical Ralph Wiggum guide — idea to spec to implementation plan to autonomous loops with disk-backed state.
@@ -515,7 +515,7 @@
 ## 39. umputun/ralphex (1.5k ⭐)
 
 **🔗** https://github.com/umputun/ralphex  
-**🍴** Forks 134 | **🔄** Updated 2026-12-26  
+**🍴** Forks 134 | **🔄** Updated 2026-12-28  
 **👤** Umputun — author of ralphex extended Ralph loop
 
 > Extended Ralph loop CLI for autonomous AI-driven plan execution with multi-agent backends.
@@ -527,7 +527,7 @@
 ## 40. open-gsd/gsd-pi (1.5k ⭐)
 
 **🔗** https://github.com/open-gsd/gsd-pi  
-**🍴** Forks 130 | **🔄** Updated 2026-12-27  
+**🍴** Forks 130 | **🔄** Updated 2026-12-29  
 **👤** open-gsd — GSD-Pi maintainers
 
 > GSD meta-prompting and spec-driven development (Pi edition) for long-running autonomous agents with big-picture awareness.
@@ -551,7 +551,7 @@
 ## 42. modu-ai/moai-adk (1.3k ⭐)
 
 **🔗** https://github.com/modu-ai/moai-adk  
-**🍴** Forks 226 | **🔄** Updated 2026-12-26  
+**🍴** Forks 226 | **🔄** Updated 2026-12-28  
 **👤** modu-ai — moai-adk agentic development kit team
 
 > SPEC-first agentic development kit — 24 AI agents, 52 skills, TDD/DDD quality gates, Go CLI with zero deps.
@@ -563,14 +563,14 @@
 
 ### 📋 Spec-Driven Development
 
-- [superpowers](#2-obrasuperpowers-344k-) — Agentic skills framework and software development methodolog…
+- [superpowers](#2-obrasuperpowers-345k-) — Agentic skills framework and software development methodolog…
 - [spec-kit](#5-githubspec-kit-157k-) — Toolkit to help you get started with Spec-Driven Development
 - [OpenSpec](#9-fission-aiopenspec-78k-) — Spec-driven development (SDD) for AI coding assistants
 - [BMAD-METHOD](#10-bmad-code-orgbmad-method-57k-) — Breakthrough Method for Agile AI Driven Development
 - [plugins](#12-cursorplugins-28k-) — Cursor's official plugin specification and marketplace, pack…
 - [gsd-core](#19-open-gsdgsd-core-13k-) — Git
 - [cc-sdd](#25-gotalabcc-sdd-38k-) — Minimal SDD harness that turns approved specs into long-runn…
-- [comet](#26-rpamiscomet-33k-) — Resumable long-running coding workflow and skill platform co…
+- [comet](#26-rpamiscomet-34k-) — Resumable long-running coding workflow and skill platform co…
 - [ralph-orchestrator](#28-mikeyobrienralph-orchestrator-32k-) — Improved Ralph Wiggum implementation for autonomous AI agent…
 - [pilot-shell](#35-maxritterpilot-shell-22k-) — Spec-driven planning, enforced TDD, persistent memory, and q…
 - [spec-kitty](#37-spec-kittyspec-kitty-18k-) — Spec-driven development toolkit for Claude, Cursor, Gemini, …
@@ -579,7 +579,7 @@
 
 ### 🔁 Agent Iteration Loops
 
-- [superpowers](#2-obrasuperpowers-344k-) — Agentic skills framework and software development methodolog…
+- [superpowers](#2-obrasuperpowers-345k-) — Agentic skills framework and software development methodolog…
 - [autoresearch](#8-karpathyautoresearch-103k-) — Autonomous AI research loop for single-GPU nanochat training…
 - [plugins](#12-cursorplugins-28k-) — Cursor's official plugin specification and marketplace, pack…
 - [ralph](#15-snarktankralph-23k-) — Autonomous AI agent loop that runs repeatedly until all PRD …
@@ -588,13 +588,13 @@
 - [loopx](#23-loopx-projectloopx-69k-) — Lightweight state kernel for long-running AI agent teams, wi…
 - [claude-plugins-community](#24-anthropicsclaude-plugins-community-5k-) — Read-only mirror of the community plugin marketplace for Cla…
 - [cc-sdd](#25-gotalabcc-sdd-38k-) — Minimal SDD harness that turns approved specs into long-runn…
-- [comet](#26-rpamiscomet-33k-) — Resumable long-running coding workflow and skill platform co…
+- [comet](#26-rpamiscomet-34k-) — Resumable long-running coding workflow and skill platform co…
 - [loopy](#27-forward-futureloopy-33k-) — Library and companion skill for discovering, auditing, desig…
 - [ralph-orchestrator](#28-mikeyobrienralph-orchestrator-32k-) — Improved Ralph Wiggum implementation for autonomous AI agent…
 - [ralphy](#29-michaelshimelesralphy-3k-) — Ralph Wiggum-style autonomous bash loop running Claude Code,…
-- [agent-teams-ai](#31-777geniusagent-teams-ai-27k-) — Desktop app for autonomous multi-agent teams with task board…
-- [ralph-tui](#32-subsyralph-tui-25k-) — Terminal UI orchestrator connecting coding agents to task li…
-- [zeroshot](#33-the-open-enginezeroshot-25k-) — Multi-agent orchestration CLI for autonomous software engine…
+- [agent-teams-ai](#31-777geniusagent-teams-ai-28k-) — Desktop app for autonomous multi-agent teams with task board…
+- [zeroshot](#32-the-open-enginezeroshot-25k-) — Multi-agent orchestration CLI for autonomous software engine…
+- [ralph-tui](#33-subsyralph-tui-25k-) — Terminal UI orchestrator connecting coding agents to task li…
 - [open-ralph-wiggum](#36-th0rgalopen-ralph-wiggum-19k-) — Ralph loop CLI for OpenCode, Claude Code, and Codex — run `r…
 - [how-to-ralph-wiggum](#38-ghuntleyhow-to-ralph-wiggum-18k-) — Canonical Ralph Wiggum guide — idea to spec to implementatio…
 - [ralphex](#39-umputunralphex-15k-) — Extended Ralph loop CLI for autonomous AI-driven plan execut…
@@ -603,11 +603,11 @@
 
 ### 🤖 Skills & Workflows
 
-- [skills](#1-mattpocockskills-358k-) — Matt Pocock's personal skills collection, straight from his
-- [superpowers](#2-obrasuperpowers-344k-) — Agentic skills framework and software development methodolog…
-- [ECC](#3-affaan-mecc-330k-) — Agent harness performance optimization system — skills, inst…
-- [andrej-karpathy-skills](#4-multica-aiandrej-karpathy-skills-243k-) — A single CLAUDE
-- [taste-skill](#6-leonxlnxtaste-skill-134k-) — Design taste skill that stops AI from generating boring, gen…
+- [skills](#1-mattpocockskills-360k-) — Matt Pocock's personal skills collection, straight from his
+- [superpowers](#2-obrasuperpowers-345k-) — Agentic skills framework and software development methodolog…
+- [ECC](#3-affaan-mecc-331k-) — Agent harness performance optimization system — skills, inst…
+- [andrej-karpathy-skills](#4-multica-aiandrej-karpathy-skills-244k-) — A single CLAUDE
+- [taste-skill](#6-leonxlnxtaste-skill-135k-) — Design taste skill that stops AI from generating boring, gen…
 - [agent-skills](#7-addyosmaniagent-skills-127k-) — Production-grade engineering skills for AI coding agents
 - [plugins](#12-cursorplugins-28k-) — Cursor's official plugin specification and marketplace, pack…
 - [compound-engineering-plugin](#13-everyinccompound-engineering-plugin-27k-) — Every's official Compound Engineering plugin, packaging rese…
@@ -619,8 +619,8 @@
 
 ### ⚡ Optimization & Methodology
 
-- [superpowers](#2-obrasuperpowers-344k-) — Agentic skills framework and software development methodolog…
-- [ECC](#3-affaan-mecc-330k-) — Agent harness performance optimization system — skills, inst…
+- [superpowers](#2-obrasuperpowers-345k-) — Agentic skills framework and software development methodolog…
+- [ECC](#3-affaan-mecc-331k-) — Agent harness performance optimization system — skills, inst…
 - [planning-with-files](#11-othmanadiplanning-with-files-29k-) — Persistent file-based planning for AI coding agents — crash-…
 - [prime-agent](#14-primeintellect-aiprime-agent-23k-) — Prime Intellect's open-source self-improving coding and rese…
 - [pydantic-ai](#16-pydanticpydantic-ai-22k-) — Pydantic's typed Python AI SDK and agent harness for multi-m…
@@ -648,4 +648,4 @@ Linked projects remain under their respective upstream licenses.
 
 ---
 
-*Curated by wind8 | 2026-12-27*
+*Curated by wind8 | 2026-12-29*

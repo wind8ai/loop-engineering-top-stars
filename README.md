@@ -3,18 +3,18 @@
 **中文** | [English](./README.en.md) · [备选榜](./README.overflow.md)
 
 > GitHub 高星 Loop Engineering 项目精选 — Spec 驱动 · Agent 迭代循环 · SDD 工作流  
-> 来源：[wind8ai 的 loop-engineering 列表](https://github.com/stars/wind8ai/lists/loop-engineering) · 更新：2026-12-27
+> 来源：[wind8ai 的 loop-engineering 列表](https://github.com/stars/wind8ai/lists/loop-engineering) · 更新：2026-12-29
 
 ---
 
 ## 目录
 
-01. [mattpocock/skills (358k ⭐)](#1-mattpocockskills-358k-)
-02. [obra/superpowers (344k ⭐)](#2-obrasuperpowers-344k-)
-03. [affaan-m/ECC (330k ⭐)](#3-affaan-mecc-330k-)
-04. [multica-ai/andrej-karpathy-skills (243k ⭐)](#4-multica-aiandrej-karpathy-skills-243k-)
+01. [mattpocock/skills (360k ⭐)](#1-mattpocockskills-360k-)
+02. [obra/superpowers (345k ⭐)](#2-obrasuperpowers-345k-)
+03. [affaan-m/ECC (331k ⭐)](#3-affaan-mecc-331k-)
+04. [multica-ai/andrej-karpathy-skills (244k ⭐)](#4-multica-aiandrej-karpathy-skills-244k-)
 05. [github/spec-kit (157k ⭐)](#5-githubspec-kit-157k-)
-06. [Leonxlnx/taste-skill (134k ⭐)](#6-leonxlnxtaste-skill-134k-)
+06. [Leonxlnx/taste-skill (135k ⭐)](#6-leonxlnxtaste-skill-135k-)
 07. [addyosmani/agent-skills (127k ⭐)](#7-addyosmaniagent-skills-127k-)
 08. [karpathy/autoresearch (103k ⭐)](#8-karpathyautoresearch-103k-)
 09. [Fission-AI/OpenSpec (78k ⭐)](#9-fission-aiopenspec-78k-)
@@ -34,14 +34,14 @@
 23. [loopx-project/loopx (6.9k ⭐)](#23-loopx-projectloopx-69k-)
 24. [anthropics/claude-plugins-community (5k ⭐)](#24-anthropicsclaude-plugins-community-5k-)
 25. [gotalab/cc-sdd (3.8k ⭐)](#25-gotalabcc-sdd-38k-)
-26. [rpamis/comet (3.3k ⭐)](#26-rpamiscomet-33k-)
+26. [rpamis/comet (3.4k ⭐)](#26-rpamiscomet-34k-)
 27. [Forward-Future/loopy (3.3k ⭐)](#27-forward-futureloopy-33k-)
 28. [mikeyobrien/ralph-orchestrator (3.2k ⭐)](#28-mikeyobrienralph-orchestrator-32k-)
 29. [michaelshimeles/ralphy (3k ⭐)](#29-michaelshimelesralphy-3k-)
 30. [humanlayer/advanced-context-engineering-for-coding-agents (2.9k ⭐)](#30-humanlayeradvanced-context-engineering-for-coding-agents-29k-)
-31. [777genius/agent-teams-ai (2.7k ⭐)](#31-777geniusagent-teams-ai-27k-)
-32. [subsy/ralph-tui (2.5k ⭐)](#32-subsyralph-tui-25k-)
-33. [the-open-engine/zeroshot (2.5k ⭐)](#33-the-open-enginezeroshot-25k-)
+31. [777genius/agent-teams-ai (2.8k ⭐)](#31-777geniusagent-teams-ai-28k-)
+32. [the-open-engine/zeroshot (2.5k ⭐)](#32-the-open-enginezeroshot-25k-)
+33. [subsy/ralph-tui (2.5k ⭐)](#33-subsyralph-tui-25k-)
 34. [uber/ADR (2.2k ⭐)](#34-uberadr-22k-)
 35. [maxritter/pilot-shell (2.2k ⭐)](#35-maxritterpilot-shell-22k-)
 36. [Th0rgal/open-ralph-wiggum (1.9k ⭐)](#36-th0rgalopen-ralph-wiggum-19k-)
@@ -56,10 +56,10 @@
 
 ---
 
-## 1. mattpocock/skills (358k ⭐)
+## 1. mattpocock/skills (360k ⭐)
 
 **🔗** https://github.com/mattpocock/skills  
-**🍴** Fork 30k | **🔄** Updated 2026-12-23  
+**🍴** Fork 30k | **🔄** Updated 2026-12-28  
 **👤** Matt Pocock — TypeScript 教育 KOL，Total TypeScript 创始人
 
 > Matt Pocock 的个人 skills 目录，直接从 .claude 目录整理，面向真正的工程师。
@@ -68,10 +68,10 @@
 
 ---
 
-## 2. obra/superpowers (344k ⭐)
+## 2. obra/superpowers (345k ⭐)
 
 **🔗** https://github.com/obra/superpowers  
-**🍴** Fork 30k | **🔄** Updated 2026-12-25  
+**🍴** Fork 31k | **🔄** Updated 2026-12-25  
 **👤** Jesse Vincent — Keyboardio 创始人，开源社区资深贡献者
 
 > 完整的 coding agent 软件开发方法论与技能框架。先推导 spec，再以 subagent 驱动 TDD 开发循环，让 agent 自主高效工作数小时。
@@ -80,10 +80,10 @@
 
 ---
 
-## 3. affaan-m/ECC (330k ⭐)
+## 3. affaan-m/ECC (331k ⭐)
 
 **🔗** https://github.com/affaan-m/ECC  
-**🍴** Fork 48k | **🔄** Updated 2026-12-23  
+**🍴** Fork 48k | **🔄** Updated 2026-12-29  
 **👤** Affaan Mustafa — Anthropic 黑客松冠军，PMX 创始工程师
 
 > Agent Harness 性能优化全栈系统，涵盖 Skills、本能、记忆、安全与研究优先开发流程，面向 Claude Code / Codex / Cursor 等。
@@ -92,7 +92,7 @@
 
 ---
 
-## 4. multica-ai/andrej-karpathy-skills (243k ⭐)
+## 4. multica-ai/andrej-karpathy-skills (244k ⭐)
 
 **🔗** https://github.com/multica-ai/andrej-karpathy-skills  
 **🍴** Fork 24k | **🔄** Updated 2026-04-20  
@@ -116,10 +116,10 @@
 
 ---
 
-## 6. Leonxlnx/taste-skill (134k ⭐)
+## 6. Leonxlnx/taste-skill (135k ⭐)
 
 **🔗** https://github.com/Leonxlnx/taste-skill  
-**🍴** Fork 9.1k | **🔄** Updated 2026-12-27  
+**🍴** Fork 9.2k | **🔄** Updated 2026-12-28  
 **👤** Leon Lin — Taste Skill 创始人
 
 > 开源设计品味 Skill，为 AI coding agent 提供更好的布局、排版、间距与动效审美。
@@ -155,7 +155,7 @@
 ## 9. Fission-AI/OpenSpec (78k ⭐)
 
 **🔗** https://github.com/Fission-AI/OpenSpec  
-**🍴** Fork 5.3k | **🔄** Updated 2026-12-26  
+**🍴** Fork 5.3k | **🔄** Updated 2026-12-29  
 **👤** Fission-AI — SDD 框架开源团队
 
 > 面向 AI coding assistant 的 Spec-Driven Development（SDD）框架。
@@ -167,7 +167,7 @@
 ## 10. bmad-code-org/BMAD-METHOD (57k ⭐)
 
 **🔗** https://github.com/bmad-code-org/BMAD-METHOD  
-**🍴** Fork 6.3k | **🔄** Updated 2026-12-27  
+**🍴** Fork 6.3k | **🔄** Updated 2026-12-28  
 **👤** BMAD 团队 — AI 驱动敏捷开发方法论开源组织
 
 > Breakthrough Method for Agile AI Driven Development，AI 驱动敏捷开发的突破性方法论。
@@ -179,7 +179,7 @@
 ## 11. OthmanAdi/planning-with-files (29k ⭐)
 
 **🔗** https://github.com/OthmanAdi/planning-with-files  
-**🍴** Fork 2.4k | **🔄** Updated 2026-12-26  
+**🍴** Fork 2.4k | **🔄** Updated 2026-12-28  
 **👤** Ahmad Othman Adi (OthmanAdi) — migRaven 教育者，planning-with-files 持久化文件规划 Skill 作者
 
 > 面向 AI coding agent 的持久化文件规划 Skill。用 Markdown 计划文件对抗上下文丢失与 /clear，附带确定性完成门禁，适合长周期 agentic 任务。
@@ -191,7 +191,7 @@
 ## 12. cursor/plugins (28k ⭐)
 
 **🔗** https://github.com/cursor/plugins  
-**🍴** Fork 3.1k | **🔄** Updated 2026-12-26  
+**🍴** Fork 3.1k | **🔄** Updated 2026-12-29  
 **👤** Cursor — Cursor 插件规范与官方 marketplace 团队
 
 > Cursor 官方插件规范与 marketplace 仓库，以独立 manifest 组合 Skills、Rules、Agent 与 MCP 配置，覆盖 Spec 驱动开发、持续学习、代码审查、浏览器验证和多 Agent 编排等工程循环。
@@ -203,7 +203,7 @@
 ## 13. EveryInc/compound-engineering-plugin (27k ⭐)
 
 **🔗** https://github.com/EveryInc/compound-engineering-plugin  
-**🍴** Fork 2k | **🔄** Updated 2026-12-27  
+**🍴** Fork 2k | **🔄** Updated 2026-12-29  
 **👤** Every — Compound Engineering 方法与插件团队
 
 > Every 的 Compound Engineering 官方插件，以可复用 Skills 将研究、规划、实现、审查和经验沉淀组织为持续复利的工程工作流，支持 Claude Code、Codex 与 Cursor。
@@ -215,7 +215,7 @@
 ## 14. PrimeIntellect-ai/prime-agent (23k ⭐)
 
 **🔗** https://github.com/PrimeIntellect-ai/prime-agent  
-**🍴** Fork 2.6k | **🔄** Updated 2026-12-26  
+**🍴** Fork 2.6k | **🔄** Updated 2026-12-29  
 **👤** Prime Intellect — Prime Agent 与开放 Agent 研究基础设施团队
 
 > Prime Intellect 开源的自改进 coding 与 research Agent，以 Recursive Language Model 和 Continual Harness 组织持久 REPL、子 Agent、记忆、Skills 与可回滚的经验精炼，面向长周期自主任务。
@@ -239,7 +239,7 @@
 ## 16. pydantic/pydantic-ai (22k ⭐)
 
 **🔗** https://github.com/pydantic/pydantic-ai  
-**🍴** Fork 3.6k | **🔄** Updated 2026-12-27  
+**🍴** Fork 3.6k | **🔄** Updated 2026-12-29  
 **👤** Pydantic — Pydantic AI 与 Pydantic AI Harness 团队
 
 > Pydantic 的类型化 Python AI SDK 与 Agent Harness，统一支持多模型 Agent、实时语音、图像、embedding 和结构化输出，并以可组合能力提供记忆、子 Agent、上下文管理与长周期 coding workflow。
@@ -263,7 +263,7 @@
 ## 18. mindfold-ai/Trellis (15k ⭐)
 
 **🔗** https://github.com/mindfold-ai/Trellis  
-**🍴** Fork 929 | **🔄** Updated 2026-09-29  
+**🍴** Fork 930 | **🔄** Updated 2026-09-29  
 **👤** mindfold-ai — Trellis agent harness 团队
 
 > 高性能 Agent Harness 运行时，提供完整 agentic 工作流与多工具集成，文档见 docs.trytrellis.app。
@@ -275,7 +275,7 @@
 ## 19. open-gsd/gsd-core (13k ⭐)
 
 **🔗** https://github.com/open-gsd/gsd-core  
-**🍴** Fork 937 | **🔄** Updated 2026-12-27  
+**🍴** Fork 949 | **🔄** Updated 2026-12-28  
 **👤** open-gsd — GSD 工作流开源团队
 
 > Git. Ship. Done 工作流 Harness 核心，Spec 驱动的轻量 agentic 交付闭环。
@@ -287,7 +287,7 @@
 ## 20. cobusgreyling/loop-engineering (12k ⭐)
 
 **🔗** https://github.com/cobusgreyling/loop-engineering  
-**🍴** Fork 1.6k | **🔄** Updated 2026-12-26  
+**🍴** Fork 1.6k | **🔄** Updated 2026-12-29  
 **👤** Cobus Greyling — AI 与语言技术博主，Loop Engineering 方法论作者
 
 > Loop Engineering 实践模式与 CLI 工具集，帮你设计「代替你反复 prompt agent」的自主循环系统（受 Addy Osmani、Boris Cherny 启发），含 loop-init / loop-audit / loop-cost 等脚手架与 Loop Ready 评分。
@@ -299,7 +299,7 @@
 ## 21. kunchenguid/firstmate (9.8k ⭐)
 
 **🔗** https://github.com/kunchenguid/firstmate  
-**🍴** Fork 2.9k | **🔄** Updated 2026-12-17  
+**🍴** Fork 2.9k | **🔄** Updated 2026-12-28  
 **👤** Kun Cheng（kunchenguid）— firstmate 作者，曾任 Meta、Microsoft 与 Atlassian 工程师
 
 > 用于管理并行编码 Agent 团队的可移植 Agent 工作目录，包含指令、Skills、工具与状态约定。由主 Agent 分派独立 worktree 任务、监督执行并交付 PR 或调查报告，支持持久状态与可见会话后端。
@@ -311,7 +311,7 @@
 ## 22. frankbria/ralph-claude-code (9.8k ⭐)
 
 **🔗** https://github.com/frankbria/ralph-claude-code  
-**🍴** Fork 723 | **🔄** Updated 2026-12-19  
+**🍴** Fork 723 | **🔄** Updated 2026-12-27  
 **👤** Frank Bria — ralph-claude-code 自主开发循环作者
 
 > 面向 Claude Code 的自主 AI 开发循环，含智能退出检测，可持续运行直至任务完成。
@@ -323,7 +323,7 @@
 ## 23. loopx-project/loopx (6.9k ⭐)
 
 **🔗** https://github.com/loopx-project/loopx  
-**🍴** Fork 658 | **🔄** Updated 2026-12-27  
+**🍴** Fork 660 | **🔄** Updated 2026-12-29  
 **👤** 黄睿腾（huangruiteng）— 字节跳动 AML 工程师，loopx 作者
 
 > 面向长周期 AI Agent 团队的轻量状态内核，提供持久目标、配额感知自动唤醒、可执行待办、证据日志与可验证交接，兼容 Codex、Claude Code 等多种 Agent Loop。
@@ -335,7 +335,7 @@
 ## 24. anthropics/claude-plugins-community (5k ⭐)
 
 **🔗** https://github.com/anthropics/claude-plugins-community  
-**🍴** Fork 382 | **🔄** Updated 2026-12-16  
+**🍴** Fork 383 | **🔄** Updated 2026-12-16  
 **👤** Anthropic — Claude 社区插件目录维护团队
 
 > Claude Cowork 与 Claude Code 社区插件 marketplace 的只读镜像，收录并持续同步通过提交、安全扫描和分发审核的 Skills 与工作流插件，为可复用 Agent Loop 提供社区扩展入口。
@@ -347,7 +347,7 @@
 ## 25. gotalab/cc-sdd (3.8k ⭐)
 
 **🔗** https://github.com/gotalab/cc-sdd  
-**🍴** Fork 286 | **🔄** Updated 2026-10-22  
+**🍴** Fork 287 | **🔄** Updated 2026-10-22  
 **👤** gotalab — cc-sdd Spec 驱动开发 Harness 团队
 
 > 将已批准 spec 转化为长周期自主实现的最小 SDD Harness，含 Agent Skills，兼容 Claude Code、Codex、Cursor 等。
@@ -356,10 +356,10 @@
 
 ---
 
-## 26. rpamis/comet (3.3k ⭐)
+## 26. rpamis/comet (3.4k ⭐)
 
 **🔗** https://github.com/rpamis/comet  
-**🍴** Fork 325 | **🔄** Updated 2026-12-25  
+**🍴** Fork 325 | **🔄** Updated 2026-12-28  
 **👤** rpamis — Comet 长周期 Agent 工作流平台维护团队
 
 > 可恢复的长周期 coding workflow 与 Skill 平台，把 OpenSpec、Superpowers、执行、验证、评估和发布连接成闭环。以状态机和 phase guard 保存进度，并用证据约束阶段退出。
@@ -416,10 +416,10 @@
 
 ---
 
-## 31. 777genius/agent-teams-ai (2.7k ⭐)
+## 31. 777genius/agent-teams-ai (2.8k ⭐)
 
 **🔗** https://github.com/777genius/agent-teams-ai  
-**🍴** Fork 425 | **🔄** Updated 2026-12-26  
+**🍴** Fork 430 | **🔄** Updated 2026-12-29  
 **👤** Ilya（777genius）— Agent Teams AI 作者，专注多 Agent 协作工具
 
 > 多 Agent 团队桌面应用，通过任务看板、Agent 间通信和交叉审查组织自主协作。支持 Codex、Claude Code、OpenCode、Cursor 等多种 coding agent 与模型提供方。
@@ -428,27 +428,27 @@
 
 ---
 
-## 32. subsy/ralph-tui (2.5k ⭐)
-
-**🔗** https://github.com/subsy/ralph-tui  
-**🍴** Fork 237 | **🔄** Updated 2026-12-25  
-**👤** subsy — Ralph TUI agent 循环编排工具作者
-
-> AI Agent 循环编排 TUI：连接 Claude Code、OpenCode、Cursor CLI 等 agent 与任务列表，逐条自主执行并可视化进度。
-
-**匹配能力**：🔀 多 Agent 编排 · 🤖 Agent 集成
-
----
-
-## 33. the-open-engine/zeroshot (2.5k ⭐)
+## 32. the-open-engine/zeroshot (2.5k ⭐)
 
 **🔗** https://github.com/the-open-engine/zeroshot  
-**🍴** Fork 233 | **🔄** Updated 2026-12-25  
+**🍴** Fork 234 | **🔄** Updated 2026-12-29  
 **👤** The Open Engine Company — Zeroshot 自主工程编排团队
 
 > 自主软件工程多 Agent 编排 CLI，将实现者与独立 verifier 分离。验证失败会返回可复现问题并继续迭代，运行状态写入持久化 ledger 以支持恢复。
 
 **匹配能力**：🤖 Agent 集成
+
+---
+
+## 33. subsy/ralph-tui (2.5k ⭐)
+
+**🔗** https://github.com/subsy/ralph-tui  
+**🍴** Fork 237 | **🔄** Updated 2026-12-27  
+**👤** subsy — Ralph TUI agent 循环编排工具作者
+
+> AI Agent 循环编排 TUI：连接 Claude Code、OpenCode、Cursor CLI 等 agent 与任务列表，逐条自主执行并可视化进度。
+
+**匹配能力**：🔀 多 Agent 编排 · 🤖 Agent 集成
 
 ---
 
@@ -467,7 +467,7 @@
 ## 35. maxritter/pilot-shell (2.2k ⭐)
 
 **🔗** https://github.com/maxritter/pilot-shell  
-**🍴** Fork 181 | **🔄** Updated 2026-12-27  
+**🍴** Fork 180 | **🔄** Updated 2026-12-28  
 **👤** Max Ritter — pilot-shell 生产级 agent 工作流作者
 
 > 工程师向 Claude Code/Codex 工作流 Shell：Spec 规划、强制 TDD、持久记忆与多层质量门禁，让 agent 达到生产就绪。
@@ -491,7 +491,7 @@
 ## 37. spec-kitty/spec-kitty (1.8k ⭐)
 
 **🔗** https://github.com/spec-kitty/spec-kitty  
-**🍴** Fork 214 | **🔄** Updated 2026-12-26  
+**🍴** Fork 214 | **🔄** Updated 2026-12-29  
 **👤** Spec Kitty — spec-kitty Spec 驱动开发工具维护团队
 
 > 面向严肃软件研发的 Spec 驱动开发工具，支持 Claude、Cursor、Gemini 与 Codex，并集成 Kanban、Git worktree 和自动合并流程。
@@ -503,7 +503,7 @@
 ## 38. ghuntley/how-to-ralph-wiggum (1.8k ⭐)
 
 **🔗** https://github.com/ghuntley/how-to-ralph-wiggum  
-**🍴** Fork 147 | **🔄** Updated 2026-01-11  
+**🍴** Fork 146 | **🔄** Updated 2026-01-11  
 **👤** Geoffrey Huntley — Ralph Wiggum 方法论提出者
 
 > Ralph Wiggum 方法论主文档：从 idea → spec → IMPLEMENTATION_PLAN → 自主循环，强调磁盘状态与 backpressure 验证。
@@ -515,7 +515,7 @@
 ## 39. umputun/ralphex (1.5k ⭐)
 
 **🔗** https://github.com/umputun/ralphex  
-**🍴** Fork 134 | **🔄** Updated 2026-12-26  
+**🍴** Fork 134 | **🔄** Updated 2026-12-28  
 **👤** Umputun — ralphex 扩展 Ralph 循环作者
 
 > 扩展版 Ralph 循环 CLI，面向自主 AI 驱动的 plan 执行，支持多 agent 后端与完成信号检测。
@@ -527,7 +527,7 @@
 ## 40. open-gsd/gsd-pi (1.5k ⭐)
 
 **🔗** https://github.com/open-gsd/gsd-pi  
-**🍴** Fork 130 | **🔄** Updated 2026-12-27  
+**🍴** Fork 130 | **🔄** Updated 2026-12-29  
 **👤** open-gsd — GSD-Pi 维护团队
 
 > GSD meta-prompting 与 Spec 驱动开发系统（Pi 版），支持 agent 长时间自主运行并保持全局上下文。
@@ -551,7 +551,7 @@
 ## 42. modu-ai/moai-adk (1.3k ⭐)
 
 **🔗** https://github.com/modu-ai/moai-adk  
-**🍴** Fork 226 | **🔄** Updated 2026-12-26  
+**🍴** Fork 226 | **🔄** Updated 2026-12-28  
 **👤** modu-ai — moai-adk Agentic 开发套件团队
 
 > SPEC 优先 Agentic 开发套件：24 个 AI agent + 52 个 skills，含 TDD/DDD 质量门禁，Go CLI、零依赖。
@@ -568,23 +568,23 @@
 - [BMAD-METHOD](#10-bmad-code-orgbmad-method-57k-) — Breakthrough Method for Agile AI Driven Development，AI 驱动敏捷开…
 - [gsd-core](#19-open-gsdgsd-core-13k-) — Git. Ship. Done 工作流 Harness 核心，Spec 驱动的轻量 agentic 交付闭环
 - [cc-sdd](#25-gotalabcc-sdd-38k-) — 将已批准 spec 转化为长周期自主实现的最小 SDD Harness，含 Agent Skills，兼容 Claude…
-- [comet](#26-rpamiscomet-33k-) — 可恢复的长周期 coding workflow 与 Skill 平台，把 OpenSpec、Superpowers、执行…
+- [comet](#26-rpamiscomet-34k-) — 可恢复的长周期 coding workflow 与 Skill 平台，把 OpenSpec、Superpowers、执行…
 - [spec-kitty](#37-spec-kittyspec-kitty-18k-) — 面向严肃软件研发的 Spec 驱动开发工具，支持 Claude、Cursor、Gemini 与 Codex，并集成 Ka…
 - [gsd-pi](#40-open-gsdgsd-pi-15k-) — GSD meta-prompting 与 Spec 驱动开发系统（Pi 版），支持 agent 长时间自主运行并保持全局…
 
 ### 🔁 Agent 迭代循环
 
-- [superpowers](#2-obrasuperpowers-344k-) — 完整的 coding agent 软件开发方法论与技能框架
+- [superpowers](#2-obrasuperpowers-345k-) — 完整的 coding agent 软件开发方法论与技能框架
 - [ralph](#15-snarktankralph-23k-) — 自主 Agent 循环框架：按 PRD 条目反复执行直至全部完成，适合长周期无人值守 feature 交付
 - [loop-engineering](#20-cobusgreylingloop-engineering-12k-) — Loop Engineering 实践模式与 CLI 工具集，帮你设计「代替你反复 prompt agent」的自主循环…
 - [ralph-claude-code](#22-frankbriaralph-claude-code-98k-) — 面向 Claude Code 的自主 AI 开发循环，含智能退出检测，可持续运行直至任务完成
 - [loopx](#23-loopx-projectloopx-69k-) — 面向长周期 AI Agent 团队的轻量状态内核，提供持久目标、配额感知自动唤醒、可执行待办、证据日志与可验证交接，兼容…
 - [claude-plugins-community](#24-anthropicsclaude-plugins-community-5k-) — Claude Cowork 与 Claude Code 社区插件 marketplace 的只读镜像，收录并持续同步通过…
-- [comet](#26-rpamiscomet-33k-) — 可恢复的长周期 coding workflow 与 Skill 平台，把 OpenSpec、Superpowers、执行…
+- [comet](#26-rpamiscomet-34k-) — 可恢复的长周期 coding workflow 与 Skill 平台，把 OpenSpec、Superpowers、执行…
 - [loopy](#27-forward-futureloopy-33k-) — 可复用 Agent Loop 目录与配套 Skill，帮助 agent 发现、审计、设计、执行和复盘带反馈的工作流
 - [ralph-orchestrator](#28-mikeyobrienralph-orchestrator-32k-) — Ralph Wiggum 自主 AI agent 编排的改进实现，支持多后端与长周期任务循环直至 spec 完成
 - [ralphy](#29-michaelshimelesralphy-3k-) — Ralph Wiggum 式自主 bash 循环，可驱动 Claude Code、Codex、Cursor 等 agen…
-- [ralph-tui](#32-subsyralph-tui-25k-) — AI Agent 循环编排 TUI：连接 Claude Code、OpenCode、Cursor CLI 等 agent…
+- [ralph-tui](#33-subsyralph-tui-25k-) — AI Agent 循环编排 TUI：连接 Claude Code、OpenCode、Cursor CLI 等 agent…
 - [open-ralph-wiggum](#36-th0rgalopen-ralph-wiggum-19k-) — OpenCode / Claude Code / Codex 上的 Ralph 循环 CLI：`ralph "promp…
 - [how-to-ralph-wiggum](#38-ghuntleyhow-to-ralph-wiggum-18k-) — Ralph Wiggum 方法论主文档：从 idea → spec → IMPLEMENTATION_PLAN → 自主…
 - [ralphex](#39-umputunralphex-15k-) — 扩展版 Ralph 循环 CLI，面向自主 AI 驱动的 plan 执行，支持多 agent 后端与完成信号检测
@@ -592,10 +592,10 @@
 
 ### 🤖 Skills 与工作流
 
-- [skills](#1-mattpocockskills-358k-) — Matt Pocock 的个人 skills 目录，直接从 .claude 目录整理，面向真正的工程师
-- [ECC](#3-affaan-mecc-330k-) — Agent Harness 性能优化全栈系统，涵盖 Skills、本能、记忆、安全与研究优先开发流程，面向 Claude…
-- [andrej-karpathy-skills](#4-multica-aiandrej-karpathy-skills-243k-) — 基于 Andrej Karpathy 对 LLM 编程陷阱的观察整理的单文件 CLAUDE.md 指南，以「先思考再编码…
-- [taste-skill](#6-leonxlnxtaste-skill-134k-) — 开源设计品味 Skill，为 AI coding agent 提供更好的布局、排版、间距与动效审美
+- [skills](#1-mattpocockskills-360k-) — Matt Pocock 的个人 skills 目录，直接从 .claude 目录整理，面向真正的工程师
+- [ECC](#3-affaan-mecc-331k-) — Agent Harness 性能优化全栈系统，涵盖 Skills、本能、记忆、安全与研究优先开发流程，面向 Claude…
+- [andrej-karpathy-skills](#4-multica-aiandrej-karpathy-skills-244k-) — 基于 Andrej Karpathy 对 LLM 编程陷阱的观察整理的单文件 CLAUDE.md 指南，以「先思考再编码…
+- [taste-skill](#6-leonxlnxtaste-skill-135k-) — 开源设计品味 Skill，为 AI coding agent 提供更好的布局、排版、间距与动效审美
 - [agent-skills](#7-addyosmaniagent-skills-127k-) — 生产级 AI coding agent 工程技能集合，覆盖现代工程实践关键场景
 - [plugins](#12-cursorplugins-28k-) — Cursor 官方插件规范与 marketplace 仓库，以独立 manifest 组合 Skills、Rules、A…
 - [compound-engineering-plugin](#13-everyinccompound-engineering-plugin-27k-) — Every 的 Compound Engineering 官方插件，以可复用 Skills 将研究、规划、实现、审查和经…
@@ -608,7 +608,7 @@
 
 ### ⚡ 优化与方法论
 
-- [ECC](#3-affaan-mecc-330k-) — Agent Harness 性能优化全栈系统，涵盖 Skills、本能、记忆、安全与研究优先开发流程，面向 Claude…
+- [ECC](#3-affaan-mecc-331k-) — Agent Harness 性能优化全栈系统，涵盖 Skills、本能、记忆、安全与研究优先开发流程，面向 Claude…
 - [autoresearch](#8-karpathyautoresearch-103k-) — 单 GPU nanochat 训练的自主 AI 研究循环：agent 修改 train.py、跑 5 分钟实验、用 va…
 - [planning-with-files](#11-othmanadiplanning-with-files-29k-) — 面向 AI coding agent 的持久化文件规划 Skill
 - [prime-agent](#14-primeintellect-aiprime-agent-23k-) — Prime Intellect 开源的自改进 coding 与 research Agent，以 Recursive L…
@@ -617,8 +617,8 @@
 - [gsd-core](#19-open-gsdgsd-core-13k-) — Git. Ship. Done 工作流 Harness 核心，Spec 驱动的轻量 agentic 交付闭环
 - [cc-sdd](#25-gotalabcc-sdd-38k-) — 将已批准 spec 转化为长周期自主实现的最小 SDD Harness，含 Agent Skills，兼容 Claude…
 - [advanced-context-engineering-for-coding-agents](#30-humanlayeradvanced-context-engineering-for-coding-agents-29k-) — Advanced Context Engineering（ACE）for coding agents：长上下文窗口下的检…
-- [agent-teams-ai](#31-777geniusagent-teams-ai-27k-) — 多 Agent 团队桌面应用，通过任务看板、Agent 间通信和交叉审查组织自主协作
-- [zeroshot](#33-the-open-enginezeroshot-25k-) — 自主软件工程多 Agent 编排 CLI，将实现者与独立 verifier 分离
+- [agent-teams-ai](#31-777geniusagent-teams-ai-28k-) — 多 Agent 团队桌面应用，通过任务看板、Agent 间通信和交叉审查组织自主协作
+- [zeroshot](#32-the-open-enginezeroshot-25k-) — 自主软件工程多 Agent 编排 CLI，将实现者与独立 verifier 分离
 - [ADR](#34-uberadr-22k-) — Uber 开源的企业 Agent 安全系统，通过遥测观测、安全基准和双层威胁检测分析 Cursor、Claude Cod…
 - [pilot-shell](#35-maxritterpilot-shell-22k-) — 工程师向 Claude Code/Codex 工作流 Shell：Spec 规划、强制 TDD、持久记忆与多层质量门禁，…
 
@@ -640,4 +640,4 @@
 
 ---
 
-*由 wind8 整理 | 2026-12-27*
+*由 wind8 整理 | 2026-12-29*
